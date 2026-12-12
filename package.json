@@ -66,7 +66,7 @@
     "test:observability": "pnpm --filter \"./observability/*\" test",
     "lint-staged": "lint-staged",
     "lint": "pnpm turbo --filter \"!./examples/**/*\" --filter \"!./docs/**/*\" --filter \"!@internal/playground\" lint",
-    "preinstall": "node preinstall.js",
+    "preinstall": "npx only-allow pnpm",
     "prepare": "husky",
     "prettier:format": "prettier --write . --log-level warn",
     "prettier:format:check": "prettier --check .",
